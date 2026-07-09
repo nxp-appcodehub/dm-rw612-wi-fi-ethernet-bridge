@@ -1,0 +1,7 @@
+ExitOnError 1
+r
+h
+loadfile "C:\Users\nxf63916\Documents\MCUXpressoIDE_25.6.136\workspace\frdmrw612_wifi_cli\Debug\frdmrw612_wifi_cli.hex"
+qc
+
+qc
